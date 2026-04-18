@@ -1,0 +1,141 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: Arial;
+    box-sizing: border-box;
+}
+
+body {
+    background: #f8f6f4;
+}
+
+/* NAVBAR */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+    background: #c0392b;
+    color: white;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+header input {
+    padding: 8px;
+    width: 40%;
+    border-radius: 20px;
+    border: none;
+}
+
+.nav-right button {
+    margin-left: 10px;
+    padding: 8px 12px;
+    border: none;
+    background: white;
+    color: #c0392b;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+/* HERO */
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 40px;
+    background: linear-gradient(to right, #d64541, #e74c3c);
+    color: white;
+}
+
+.hero img {
+    width: 300px;
+    border-radius: 20px;
+}
+
+.hero-text h2 {
+    font-size: 40px;
+}
+
+.btn {
+    margin-top: 15px;
+    padding: 10px 20px;
+    background: white;
+    color: #e74c3c;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+/* MENU */
+.menu {
+    padding: 30px;
+}
+
+.menu-items {
+    display: flex;
+    gap: 15px;
+    margin-top: 10px;
+}
+
+.menu-items div {
+    padding: 15px;
+    background: white;
+    border-radius: 15px;
+    cursor: pointer;
+}
+
+/* PRODUCTS */
+.products {
+    padding: 30px;
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+}
+
+.product {
+    background: white;
+    padding: 15px;
+    border-radius: 15px;
+    text-align: center;
+}
+
+.product img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.product button {
+    margin-top: 10px;
+    padding: 8px;
+    width: 100%;
+    border: none;
+    background: #e74c3c;
+    color: white;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+/* PROMISE */
+.promise {
+    padding: 30px;
+}
+
+.features {
+    display: flex;
+    gap: 20px;
+}
+
+/* FOOTER */
+footer {
+    background: #c0392b;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
